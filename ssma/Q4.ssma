@@ -1,0 +1,46 @@
+	push 20
+	push x
+	store
+	push x
+	load
+	push $false_branch_0
+	jump_z
+	push x
+	load
+	push 7
+	sub
+	push x
+	store
+	push x
+	load
+	push 13
+	sub
+	push $false_branch_1
+	jump_z
+	push x
+	load
+	push 3
+	sysc
+	push 2
+	sysc
+	push $ifend_2
+	jump
+$false_branch_1:
+	push 88
+	push 3
+	sysc
+	push 2
+	sysc
+$ifend_2:
+	push $ifend_3
+	jump
+$false_branch_0:
+	push 99
+	push 3
+	sysc
+	push 2
+	sysc
+$ifend_3:
+	halt
+.data
+x:0

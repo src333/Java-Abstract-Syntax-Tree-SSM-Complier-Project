@@ -1,0 +1,47 @@
+	push tobe
+	dup
+	push 5
+	swap
+	store
+	push 1
+	add
+	dup
+	push 84
+	swap
+	store
+	push 1
+	add
+	dup
+	push 111
+	swap
+	store
+	push 1
+	add
+	dup
+	push 32
+	swap
+	store
+	push 1
+	add
+	dup
+	push 66
+	swap
+	store
+	push 1
+	add
+	dup
+	push 101
+	swap
+	store
+	push tobe
+	load
+	push 4
+	sysc
+	halt
+
+.data
+orNot:0
+ornot:"         "
+tobe:"     "
+ToBe:0
+
